@@ -1,0 +1,21 @@
+streamlit>=1.38,<1.40
+numpy>=1.24,<2.0
+opencv-python-headless>=4.8,<5.0
+pillow>=10.0
+plotly>=5.20
+pandas>=2.0,<3.0
+scipy>=1.10
+protobuf>=4.25.3,<5.0
+# Keep Streamlit chart serialization compatible with the NumPy 1.x pin.
+pyarrow==18.1.0
+# MediaPipe versions newer than 0.10.14 may require a separate generated
+# protobuf/runtime combination on macOS and Streamlit deployments.
+mediapipe==0.10.14
+# Match the research environment used to train the EfficientNet-B0 + BiLSTM checkpoints.
+torch==2.2.2
+torchvision==0.17.2
+# Required by the research POS extractor's module imports.
+scikit-learn==1.5.2
+requests>=2.31,<3.0
+imageio-ffmpeg>=0.5,<1.0
+
